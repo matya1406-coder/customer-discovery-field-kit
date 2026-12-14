@@ -3,6 +3,7 @@
 **Free to use — start with [`field-kit.md`](field-kit.md) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/customer-discovery-field-kit-8/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/customer-discovery-field-kit-8/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/customer-discovery-field-kit
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
